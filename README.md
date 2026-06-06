@@ -1,13 +1,30 @@
 # Text Analysis Application
 
-Python tool that analyses text input or files to compute statistics such as words, characters, sentences, and paragraphs.
+Python application that processes text input or files to extract 
+statistical insights and word frequency patterns. Built as an 
+individual project at the University of Europe for Applied Sciences, Berlin.
 
-## Features
-- Input text or load from file
-- Word, sentence, paragraph counts
-- Word frequency analysis
-- Data visualisation with bar charts
+## What it does
 
-## Tech
-- Python
-- Matplotlib
+- Computes word count, character count, sentence and paragraph statistics
+- Performs text cleaning and preprocessing
+- Identifies most frequent words using frequency analysis
+- Visualises word distributions with Matplotlib charts
+- Supports both direct text input and file upload
+
+## Tech stack
+
+| Tool | Purpose |
+|------|---------|
+| Python | Core application logic |
+| Data structures (lists, dictionaries) | Frequency analysis |
+| Matplotlib | Data visualisation |
+| OOP + modular design | Project architecture |
+
+## Key features
+
+- Processes results in under 2 seconds
+- 3 data visualisations for non-technical users
+- Modular OOP architecture for easy extension
+
+## Project structure
